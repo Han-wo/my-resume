@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>이력서 - 한상우</title>
+    <link href="https://cdn.tailwindcss.com" rel="stylesheet" />
+    <!-- head 태그 안에 추가 -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      @media print {
+        .page-break {
+          break-before: page;
+          page-break-before: always;
+        }
+        section {
+          page-break-inside: avoid;
+        }
+      }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+        line-height: 1.5;
+        color: #333;
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 20px;
+        min-width: 640px;
+      }
+      .header {
+        border-bottom: 2px solid #4299e1;
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .profile-image {
+        width: 150px;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 8px;
+        box-shadow: 0 2px 3px rgba(0, 0, 0, 0.1);
+      }
+      .section-title {
+        color: #4299e1;
+        border-bottom: 1px solid #4299e1;
+        padding-bottom: 5px;
+        margin-bottom: 10px;
+        font-size: 1.5em;
+        font-weight: 700;
+      }
+      .highlight {
+        background-color: #f7fafc;
+        padding: 15px;
+        border-radius: 5px;
+        margin-bottom: 15px;
+      }
+      .list-item {
+        display: flex;
+        align-items: start;
+        margin-bottom: 10px;
+      }
+      .list-item::before {
+        content: "•";
+        color: #4299e1;
+        font-weight: bold;
+        display: inline-block;
+        width: 1em;
+        margin-right: 10px;
+      }
+      a {
+        color: #4299e1;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .contact-info {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+      }
+      .tech-skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 10px;
+      }
+      .tech-badge {
+        background-color: #e6f2ff;
+        color: #4299e1;
+        padding: 3px 8px;
+        border-radius: 4px;
+        font-size: 0.8em;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="mx-auto px-4">
+      <header class="header bg-gradient-to-r from-sky-50 to-white border-b">
+        <div>
+          <h1 class="text-3xl font-bold text-gray-900 leading-normal">
+            성장하는 개발자 한상우입니다.
+          </h1>
+          <div class="space-y-2 mt-3">
+            <div class="flex items-center space-x-3">
+              <i class="fas fa-phone w-5 h-5 text-sky-600"></i>
+              <span>010-8643-8661</span>
+            </div>
+            <div class="flex items-center space-x-3">
+              <i class="fas fa-envelope w-5 h-5 text-sky-600"></i>
+              <span>hansw980910@gmail.com</span>
+            </div>
+            <div class="flex items-center space-x-3">
+              <i class="fab fa-github w-5 h-5 text-sky-600"></i>
+              <a href="https://github.com/Han-wo">github.com/Han-wo</a>
+            </div>
+            <div class="mt-4 mb-10 text-base text-gray-600">
+              <strong>학력:</strong> 명지대학교 정보통신공학과
+            </div>
+            <div class="tech-skills">
+              <span class="font-600 text-gray-600">기술스택:</span>
+              <span class="tech-badge">React</span>
+              <span class="tech-badge">TypeScript</span>
+              <span class="tech-badge">Next.js</span>
+              <span class="tech-badge">Tailwind</span>
+              <span class="tech-badge">jotai</span>
+              <span class="tech-badge">zustand</span>
+              <span class="tech-badge">React-query</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <img
+            src="/public/profile.jpg"
+            alt="프로필 사진"
+            class="profile-image"
+          />
+        </div>
+      </header>
+
+      <section>
+        <h2 class="section-title flex items-center">
+          <i class="fas fa-user w-6 h-6 mr-2 text-sky-600"></i>
+          소개
+        </h2>
+        <p>
+          안녕하세요.<strong>사용자 중심의 웹 경험</strong>을 생각하는 열정적인
+          프론트엔드 개발자 한상우입니다. 프론트엔드 코드잇 부트캠프를
+          성공적으로 수료하며, <strong>사용자의 경험을 개선하는 개발</strong>에
+          대한 열정을 키웠습니다. 개발자이자 일상적인 웹 사용자로서, 저는 불편한
+          사용자 경험을 마주할 때마다 이를 개선할 수 있는 창의적인 해결책을
+          고민합니다. 이러한 경험들이 제 개발 철학의 근간이 되어, 사용자 중심의
+          직관적이고 효율적인 인터페이스 구현에 항상 주력하고 있습니다.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="section-title flex items-center mt-5">
+          <i class="fas fa-bolt w-6 h-6 mr-2 text-sky-600"></i>
+          주요 강점
+        </h2>
+        <div class="highlight">
+          <h3 class="font-semibold text-lg mb-3">사용자 중심의 UI/UX 설계</h3>
+          <div class="list-item">
+            낙관적 업데이트를 이용하여 사용자 경험 개선 -
+            <a
+              href="https://www.notion.so/127be08797b4801fa058c7a9f6060bb2?pvs=4"
+              >적용사례 링크</a
+            >
+          </div>
+          <div class="list-item">
+            빈화면 대신 로딩화면 혹은 컴포넌트의 로딩상태를 활용하여 사용자 경험
+            개선
+          </div>
+          <div class="list-item">
+            베타 테스트를 통한 사용자들의 의견 수렴 -
+            <a
+              href="https://www.notion.so/127be08797b4801fa058c7a9f6060bb2?pvs=4"
+              >적용사례 링크</a
+            >
+          </div>
+        </div>
+
+        <div class="highlight">
+          <h3 class="font-semibold text-lg mb-3">효율적인 코드 관리</h3>
+          <div class="list-item">
+            커스텀 훅과 고차 컴포넌트를 적절하게 활용하여 재사용성 높은 코드
+            작성 -
+            <a
+              href="https://velog.io/@hansw98/%EC%BB%A4%EC%8A%A4%ED%85%80%ED%9B%85-vs-%EA%B3%A0%EC%B0%A8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8"
+              >블로그 링크</a
+            >
+          </div>
+          <div class="list-item">
+            컴포넌트 설계 시 SOLID 원칙을 적용하여 유지보수가 용이한 구조 구축
+          </div>
+          <div class="list-item">
+            성능 모니터링 도구를 활용한 지속적인 코드 최적화 및 리팩토링
+          </div>
+        </div>
+
+        <div class="highlight">
+          <h3 class="font-semibold text-lg mb-3">개발자 경험 개선</h3>
+          <div class="list-item">
+            MSW를 활용하여 프론트엔드와 백엔드의 협업 속도 및 개발 경험을 개선 -
+            <a
+              href="https://www.notion.so/MSW-127be08797b480c4a930fe21063d0fce?pvs=4"
+              >적용사례 링크</a
+            >
+          </div>
+          <div class="list-item">
+            GitHub Actions을 활용한 자동 배포 및 Storybook 크로마틱 자동 배포로
+            협업 속도 향상
+          </div>
+          <div class="list-item">
+            Docker를 활용한 개발 환경 표준화 및 배포 프로세스 간소화 -
+            <a
+              href="https://velog.io/@hansw98/Next.jsNextjs-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%8F%84%EC%BB%A4%EB%A1%9C-%EB%B9%8C%EB%93%9C%ED%95%98%EA%B8%B0"
+              >적용사례 링크</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="page-break">
+        <h2 class="section-title flex items-center page-break pt-10">
+          <i class="fas fa-bolt w-6 h-6 mr-2 text-sky-600"></i>
+          성능 최적화에 대한 열정
+        </h2>
+        <div class="highlight">
+          <h3 class="font-semibold text-lg mb-3">초기 로딩 속도 최적화 전략</h3>
+          <div class="list-item">
+            <div>
+              <strong>라우트 기반 코드 스플리팅</strong>으로 애플리케이션 성능
+              극대화
+              <p class="text-gray-600 ml-4 mt-1">- 불필요한 코드 로딩 최소화</p>
+              <p class="text-gray-600 ml-4 mt-1">- 초기 번들 사이즈 감소</p>
+              <p class="text-gray-600 ml-4 mt-1">
+                - 사용자가 실제로 필요로 하는 컴포넌트만 동적 로딩
+              </p>
+              <p class="text-gray-600 ml-4 mt-1">
+                - Webpack의 Dynamic Import와 React.lazy() 활용
+              </p>
+            </div>
+          </div>
+          <div class="list-item">
+            <div>
+              <strong>Next.js SSR/SSG 전략적 활용</strong>으로 로딩 성능 혁신
+              <p class="text-gray-600 ml-4 mt-1">
+                - 최근 프로젝트에서 초기 로딩 시간 50% 단축
+              </p>
+              <p class="text-gray-600 ml-4 mt-1">
+                - FCP(First Contentful Paint) 최적화
+              </p>
+              <p class="text-gray-600 ml-4 mt-1">
+                - 서버 사이드 렌더링을 통한 초기 렌더링 성능 개선
+              </p>
+              <p class="text-gray-600 ml-4 mt-1">
+                - 정적 사이트 생성(SSG)을 통한 빠른 초기 로딩 구현
+              </p>
+            </div>
+          </div>
+          <div class="list-item">
+            <div>
+              <strong>프리페칭(Prefetching) 및 프리로딩 고도화</strong>
+              <p class="text-gray-600 ml-4 mt-1">
+                - 사용자 행동 예측 기반 리소스 사전 로딩
+              </p>
+              <p class="text-gray-600 ml-4 mt-1">
+                - 링크 호버 시 페이지 프리페칭 구현
+              </p>
+              <a
+                href="https://www.notion.so/127be08797b480128980e426da6bae47?pvs=4"
+                class="text-sky-600 hover:text-sky-700 ml-4"
+                >상세 적용사례 보기</a
+              >
+            </div>
+          </div>
+          <div class="list-item">
+            <div>
+              <strong>웹 폰트 및 이미지 최적화</strong>
+              <p class="text-gray-600 ml-4 mt-1">
+                - WOFF2 포맷 우선 적용으로 폰트 로딩 최적화 -> 이미지 지연
+                로딩(Lazy Loading) 구현 -> 웹 폰트 로딩 성능 개선 전략 수립 ->
+                WebP 포맷 활용한 이미지 압축
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="highlight">
+          <h3 class="font-semibold text-lg mb-3">데이터 및 상태 관리 최적화</h3>
+          <div class="list-item">
+            <div>
+              <strong>React Query를 활용한 데이터 페칭 최적화</strong>
+              <p class="text-gray-600 ml-4 mt-1">
+                - 중복 데이터 요청 최소화 -> 효율적인 캐싱 전략 구현 -> 실시간
+                데이터 동기화 및 상태 관리 개선
+              </p>
+            </div>
+          </div>
+          <div class="list-item">
+            <div>
+              <strong>클라이언트/서버 컴포넌트 최적화</strong>
+              <p class="text-gray-600 ml-4 mt-1">
+                - 서버 사이드 렌더링과 클라이언트 사이드 렌더링의 전략적 활용 ->
+                서버 부하 30% 감소 -> 사용자 경험 및 성능 동시 개선 -> 서버
+                컴포넌트를 통한 초기 렌더링 성능 최적화
+              </p>
+              <a
+                href="https://velog.io/@hansw98/next-cookie%EC%82%AC%EC%9A%A9%EA%B8%B0"
+                class="text-sky-600 hover:text-sky-700 ml-4"
+                >블로그 포스트 보기</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title flex items-center pt-10">
+          <i class="fas fa-users w-6 h-6 mr-2 text-sky-600"></i>
+          협업 및 커뮤니케이션
+        </h2>
+        <div class="highlight">
+          <h3 class="font-semibold text-lg mb-3">
+            테니지먼트 기반 강점을 살린 커뮤니케이션(외교, 동기부여)
+          </h3>
+          <div class="list-item">
+            <div>
+              <strong>테니지먼트 검사 기반 협업 스타일</strong>
+              <p class="text-gray-600 ml-4 mt-1">
+                - 개인의 강점을 기반으로 한 효과적인 팀 협업 접근 -> 자신의
+                고유한 협업 스타일 이해 및 활용 -> 팀 내 개인의 강점 극대화 및
+                상호 보완
+              </p>
+            </div>
+          </div>
+          <div class="list-item">
+            <div>
+              <strong>효과적인 팀 커뮤니케이션</strong>
+              <p class="text-gray-600 ml-4 mt-1">
+                - 데일리 스크럼과 KTP(Keep Try Problem) 회고를 통한 지속적인 팀
+                소통 -> 팀원들의 강점 파악 및 적절한 업무 분배로 팀 생산성 향상
+                -> 팀 내 의사소통 만족도 개선
+              </p>
+            </div>
+          </div>
+          <div class="list-item">
+            <div>
+              <strong>코드 리뷰 프로세스 개선</strong>
+              <p class="text-gray-600 ml-4 mt-1">
+                - 리뷰 중요도 분류 및 PR 우선순위 체계화 -> 건설적이고 명확한
+                피드백 제공 -> 마지막 팀원 리뷰에서 리더십과 소통 능력 인정
+              </p>
+            </div>
+          </div>
+          <div class="list-item">
+            <div>
+              <strong>협업 문화 기여</strong>
+              <p class="text-gray-600 ml-4 mt-1">
+                - 열린 소통과 상호 존중의 팀 문화 조성 -> 팀원들 간 신뢰 관계
+                구축 -> 긍정적이고 생산적인 업무 환경 창출 -> 팀원들의 강점을
+                파악하고 적절한 업무 분배를 통해 팀 전체 생산성 향상
+              </p>
+            </div>
+          </div>
+          <div class="list-item">
+            <div>
+              <strong>외교적 역량</strong>
+              <p class="text-gray-600 ml-4 mt-1">
+                - 팀 내외의 효과적인 네트워크 구축
+              </p>
+              <p class="text-gray-600 ml-4 mt-1">
+                - 원활한 의사소통을 통한 프로젝트 진행 원활화
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title flex items-center">
+          <i class="fas fa-book w-6 h-6 mr-2 text-sky-600"></i>
+          미래 목표 및 비전
+        </h2>
+        <div class="highlight">
+          <div class="list-item">
+            복잡한 상태 관리와 대규모 애플리케이션 아키텍처 설계에 대한 깊이
+            있는 이해 도모
+          </div>
+          <div class="list-item">
+            코드 리뷰 문화 정착 및 주니어 개발자 멘토링을 통한 팀 전체의 성장
+            도모
+          </div>
+          <div class="list-item">
+            개발자로서 사용자 경험뿐만 아니라 개발자의 경험을 향상시킬 수 있는
+            개발자가 되고자 함
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title flex items-center">
+          <i class="fas fa-book w-6 h-6 mr-2 text-sky-600"></i>
+          지속적인 학습
+        </h2>
+        <div class="highlight">
+          <div class="list-item">
+            SSR과 SSG: 모던 리액트 딥다이브 스터디를 통해 리액트와 Next.js 심화
+            학습
+          </div>
+          <div class="list-item">
+            마이크로 프론트엔드 아키텍처: 확장 가능하고 유지보수 용이한 시스템
+            구축을 목표로 연구 중
+          </div>
+          <div class="list-item">
+            Progressive Web Apps (PWA): 오프라인 기능과 네이티브 앱과 유사한
+            사용자 경험 제공 방법 학습 중
+          </div>
+          <div class="list-item">
+            서버/클라이언트 컴포넌트 최적화: next-cookies의 server 컴포넌트와
+            client 컴포넌트 사용에 대한 고민
+          </div>
+          ->
+          <a
+            href="https://velog.io/@hansw98/next-cookie%EC%82%AC%EC%9A%A9%EA%B8%B0"
+            >블로그 포스트</a
+          >
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
