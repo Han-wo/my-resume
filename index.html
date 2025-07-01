@@ -1,797 +1,773 @@
-<section class="page-break">
-  <h2 class="section-title flex items-center page-break pt-10">
-    <i class="fas fa-code w-6 h-6 mr-2 text-sky-600"></i>
-    프로젝트
-  </h2>
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>이력서 - 한상우</title>
+    <link href="https://cdn.tailwindcss.com" rel="stylesheet" />
+    <!-- head 태그 안에 추가 -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      @media print {
+        .page-break {
+          break-before: page;
+          page-break-before: always;
+        }
+        section {
+          page-break-inside: avoid;
+        }
+      }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+        line-height: 1.5;
+        color: #333;
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 20px;
+        min-width: 640px;
+      }
+      .header {
+        border-bottom: 2px solid #4299e1;
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .profile-image {
+        width: 150px;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 8px;
+        box-shadow: 0 2px 3px rgba(0, 0, 0, 0.1);
+      }
 
-  <!DOCTYPE html>
-  <html lang="ko">
-    <head>
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>이력서 - 한상우</title>
-      <link href="https://cdn.tailwindcss.com" rel="stylesheet" />
-      <!-- head 태그 안에 추가 -->
-      <link
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-        rel="stylesheet"
-      />
-      <style>
-        @media print {
-          .page-break {
-            break-before: page;
-            page-break-before: always;
-          }
-          section {
-            page-break-inside: avoid;
-          }
-        }
-        body {
-          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-            Helvetica, Arial, sans-serif;
-          line-height: 1.5;
-          color: #333;
-          max-width: 1000px;
-          margin: 0 auto;
-          padding: 20px;
-          min-width: 640px;
-        }
-        .header {
-          border-bottom: 2px solid #4299e1;
-          padding-bottom: 10px;
-          margin-bottom: 20px;
-          display: flex;
-          justify-content: space-between;
-          align-items: center;
-        }
-        .profile-image {
-          width: 150px;
-          height: 180px;
-          object-fit: cover;
-          border-radius: 8px;
-          box-shadow: 0 2px 3px rgba(0, 0, 0, 0.1);
-        }
+      /* 프로젝트 이미지 최적화 스타일 */
+      .project-image {
+        width: 100%;
+        max-width: 250px;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        margin-bottom: 1rem;
+      }
 
-        /* 프로젝트 이미지 최적화 스타일 */
-        .project-image {
-          width: 100%;
-          max-width: 250px;
-          height: 120px;
-          object-fit: cover;
-          border-radius: 8px;
-          box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-          margin-bottom: 1rem;
-        }
+      .project-image-container {
+        max-width: 350px;
+        margin-bottom: 1.5rem;
+      }
 
-        .project-image-container {
-          max-width: 350px;
-          margin-bottom: 1.5rem;
-        }
-
-        .section-title {
-          color: #4299e1;
-          border-bottom: 1px solid #4299e1;
-          padding-bottom: 5px;
-          margin-bottom: 10px;
-          font-size: 1.5em;
-          font-weight: 700;
-        }
-        .highlight {
-          background-color: #f7fafc;
-          padding: 15px;
-          border-radius: 5px;
-          margin-bottom: 15px;
-        }
-        .list-item {
-          display: flex;
-          align-items: start;
-          margin-bottom: 10px;
-        }
-        .list-item::before {
-          content: "•";
-          color: #4299e1;
-          font-weight: bold;
-          display: inline-block;
-          width: 1em;
-          margin-right: 10px;
-        }
-        a {
-          color: #4299e1;
-          text-decoration: none;
-        }
-        a:hover {
-          text-decoration: underline;
-        }
-        .contact-info {
-          display: flex;
-          flex-direction: column;
-          align-items: flex-end;
-        }
-        .tech-skills {
-          display: flex;
-          flex-wrap: wrap;
-          gap: 8px;
-          margin-top: 10px;
-        }
-        .tech-badge {
-          background-color: #e6f2ff;
-          color: #4299e1;
-          padding: 3px 8px;
-          border-radius: 4px;
-          font-size: 0.8em;
-        }
-      </style>
-    </head>
-    <body>
-      <main class="mx-auto px-4">
-        <header class="header bg-gradient-to-r from-sky-50 to-white border-b">
-          <div>
-            <h1 class="text-3xl font-bold text-gray-900 leading-normal">
-              프론트엔드 개발자 한상우입니다.
-            </h1>
-            <div class="space-y-2 mt-3">
-              <div class="flex items-center space-x-3">
-                <i class="fas fa-phone w-5 h-5 text-sky-600"></i>
-                <span>010-8643-8661</span>
-              </div>
-              <div class="flex items-center space-x-3">
-                <i class="fas fa-envelope w-5 h-5 text-sky-600"></i>
-                <span>hansw980910@gmail.com</span>
-              </div>
-              <div class="flex items-center space-x-3">
-                <i class="fab fa-github w-5 h-5 text-sky-600"></i>
-                <a href="https://github.com/Han-wo">github.com/Han-wo</a>
-              </div>
-              <div class="flex items-center space-x-3">
-                <i class="fas fa-blog w-5 h-5 text-sky-600"></i>
-                <a href="https://velog.io/@hansw98/posts"
-                  >velog.io/@hansw98/posts</a
-                >
-              </div>
-              <div class="mt-4 mb-10 text-base text-gray-600">
-                <strong>학력:</strong> 명지대학교 정보통신공학과 학사
-              </div>
-              <div class="tech-skills">
-                <span class="font-600 text-gray-600">기술스택:</span>
-                <span class="tech-badge">React</span>
-                <span class="tech-badge">TypeScript</span>
-                <span class="tech-badge">Next.js</span>
-              </div>
-            </div>
-          </div>
-          <div>
-            <img src="profile.jpg" alt="프로필 사진" class="profile-image" />
-          </div>
-        </header>
-
-        <section>
-          <h2 class="section-title flex items-center">
-            <i class="fas fa-user w-6 h-6 mr-2 text-sky-600"></i>
-            소개
-          </h2>
-          <p>
-            안녕하세요.
-            <strong>사용자 중심의 웹 경험을 고민하며 성장해온 </strong>
-            한상우입니다. 저는 개발자이자 사용자로써 일상에서 느낀 웹의 불편함을
-            개발을 통해 개선해보고자, 사용자 관점에서 문 제를 정의하고 해결하는
-            방법을 꾸준히 고민해왔습니다. 단순한 UI 구현을 넘어서,
-            <strong
-              >실제 사용자 경험과 성능을 고려한 개발에 관심이 많으며 </strong
-            >, 이러한 고민은 제가 프론트엔드를 선택한 이유이기도 합니다. 또한,
-            <strong
-              >개발자로서 동료들과의 소통을 통해 개발자 경험(DX)을 함께
-              향상</strong
-            >시키는 것도 중요하게 생각하여 항상 사용자와 팀 모두에게 이로운
-            방향을 고민합니다 아직은 성장 중인 단계이지만,
-            <strong> “오늘의 코드는 내일의 레거시다” </strong>라는 마음으로,
-            UX와 DX를 함께 고민하는 프론트엔드 개발자로 자리 잡기 위해 꾸준히
-            실천하고 있습니다
-          </p>
-        </section>
-
+      .section-title {
+        color: #4299e1;
+        border-bottom: 1px solid #4299e1;
+        padding-bottom: 5px;
+        margin-bottom: 10px;
+        font-size: 1.5em;
+        font-weight: 700;
+      }
+      .highlight {
+        background-color: #f7fafc;
+        padding: 15px;
+        border-radius: 5px;
+        margin-bottom: 15px;
+      }
+      .list-item {
+        display: flex;
+        align-items: start;
+        margin-bottom: 10px;
+      }
+      .list-item::before {
+        content: "•";
+        color: #4299e1;
+        font-weight: bold;
+        display: inline-block;
+        width: 1em;
+        margin-right: 10px;
+      }
+      a {
+        color: #4299e1;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .contact-info {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+      }
+      .tech-skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 10px;
+      }
+      .tech-badge {
+        background-color: #e6f2ff;
+        color: #4299e1;
+        padding: 3px 8px;
+        border-radius: 4px;
+        font-size: 0.8em;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="mx-auto px-4">
+      <header class="header bg-gradient-to-r from-sky-50 to-white border-b">
         <div>
-          <h2 class="section-title flex items-center mt-5">
-            <i class="fas fa-bolt w-6 h-6 mr-2 text-sky-600"></i>
-            주요 강점
-          </h2>
-          <div class="highlight">
-            <h3 class="font-semibold text-lg mb-3">
-              1. 사용자 중심의 UI/UX 설계
-            </h3>
-
-            <h4 class="font-semibold mb-2">
-              낙관적 업데이트를 통한 사용자 경험 개선
-              <a
-                href="https://www.notion.so/127be08797b4801fa058c7a9f6060bb2?pvs=4"
-                >적용사례</a
-              >
-            </h4>
-            <div class="list-item">
-              사용자에게 빈 화면을 보여주지 않고 낙관적 업데이트를 통하여
-              사용자의 경험을 개선합니다.
+          <h1 class="text-3xl font-bold text-gray-900 leading-normal">
+            성장하는 프론트엔드 개발자 한상우입니다.
+          </h1>
+          <div class="space-y-2 mt-3">
+            <div class="flex items-center space-x-3">
+              <i class="fas fa-phone w-5 h-5 text-sky-600"></i>
+              <span>010-8643-8661</span>
             </div>
-
-            <h4 class="font-semibold mb-2">
-              베타테스트를 통한 사용자와의 소통
-              <a
-                href="https://www.notion.so/127be08797b4801fa058c7a9f6060bb2?pvs=4"
-                >적용사례</a
-              >
-            </h4>
-            <div class="list-item">
-              실제 프로덕션 배포전에 베타버전을 릴리즈 하여 사용자에게 불편한
-              부분을 피드백을 받고 수정후 프로덕션버전을 배포합니다.
+            <div class="flex items-center space-x-3">
+              <i class="fas fa-envelope w-5 h-5 text-sky-600"></i>
+              <span>hansw980910@gmail.com</span>
             </div>
-            <div class="list-item">
-              구글 애널리틱스를 활용하여 베타테스트에서 사용자가 자주방문했던
-              페이지를 위주로 우선순위를 잡으며 버그 수정 및 최적화를
-              진행합니다.
+            <div class="flex items-center space-x-3">
+              <i class="fab fa-github w-5 h-5 text-sky-600"></i>
+              <a href="https://github.com/Han-wo">github.com/Han-wo</a>
             </div>
-          </div>
-
-          <div class="highlight">
-            <h3 class="font-semibold text-lg mb-3">
-              2. 효율적인 코드 관리와 모니터링
-            </h3>
-
-            <h4 class="font-semibold mb-2">
-              커스텀 훅과 고차 컴포넌트를 적절히 활용하여 재사용성이 높은 코드를
-              작성을 위한 고민
-              <a
-                href="https://velog.io/@hansw98/%EC%BB%A4%EC%8A%A4%ED%85%80%ED%9B%85-vs-%EA%B3%A0%EC%B0%A8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8"
-                >블로그 링크</a
-              >
-            </h4>
-            <div class="list-item">
-              개발단계 이전 팀원들과의 코드 디자인패턴 및 컨벤션 코드
-              재사용성에대한 회의를 진행후 패턴에 맞춰서 진행
-            </div>
-
-            <h4 class="font-semibold mb-2">
-              개발환경에서의 모니터링 및 피드백
-            </h4>
-            <div class="list-item">
-              웹 개발자 도구와 리액트 developer Tool 과 같은 성능 모니터링
-              도구를 이용하여 불필요한 리렌더링이 되는 컴포넌트와 불필요한
-              데이터 페칭을 줄이기위한 노력
-            </div>
-            <div class="list-item">
-              크롬 개발자 도구를 활용한 지속적인 성능 모니터링으로 bottleneck을
-              식별하고 개선했습니다
-            </div>
-          </div>
-
-          <div class="highlight">
-            <h3 class="font-semibold text-lg mb-3">
-              3. 개발자 경험 향상을 위한 노력
-            </h3>
-
-            <h4 class="font-semibold mb-2">
-              MSW를 활용 서버 배포 이전에서의 개발자 경험 향상
-              <a
-                href="https://www.notion.so/MSW-127be08797b480c4a930fe21063d0fce?pvs=4"
-                >적용사례</a
-              >
-            </h4>
-            <div class="list-item">
-              MSW를 이용하여 백엔드 명세서와의 동일한 데이터 구조를 가지고
-              개발을 진행하면서 개발 속도를 맞추고 백엔드 개발자와의 소통을 향상
-              시키며 수정된 부분 또한 바로바로 적용가능하여 백엔드와의 간극을
-              줄여줌
-            </div>
-            <div class="list-item">
-              불필요한 mock 데이터를 이용했던 코드가 아닌 서버배포 후
-              서버주소로만 변경하면 되어 프론트엔드 개발속도 향상 및 불필요한
-              작업을 줄여줌
-            </div>
-
-            <h4 class="font-semibold mb-1">다양한 도구 활용</h4>
-            <div class="list-item">
-              StoryBook 과 크로마틱을 통한 UI 테스트 자동배포로 UI 테스트 및
-              협업에서 사용되는 공용 컴포넌트에 대한 소통을 향상 시키며 불필요한
-              컴포넌트 디자인페이지를 제작하지 않아도 됨
-            </div>
-            <div class="list-item">
-              깃허브 액션을 활용한 자동 배포 및 PR별로의 배포환경 주소를 통한 실
-              배포전 배포환경에서 테스트 가능
-            </div>
-            <div class="list-item">
-              hursky 와 커밋 린트를 활용하여 오류를 최소화하며 팀원들과의
-              의사소통 향상에 도움
-            </div>
-            <div class="list-item">
-              Docker를 활용한 개발환경 표준화 및 배포 프로세스 간소화 및
-              빌드속도 향상 -
-              <a
-                href="https://velog.io/@hansw98/Next.jsNextjs-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%8F%84%EC%BB%A4%EB%A1%9C-%EB%B9%8C%EB%93%9C%ED%95%98%EA%B8%B0"
-                >적용사례</a
+            <div class="flex items-center space-x-3">
+              <i class="fas fa-blog w-5 h-5 text-sky-600"></i>
+              <a href="https://velog.io/@hansw98/posts"
+                >velog.io/@hansw98/posts</a
               >
             </div>
-            <div class="list-item">
-              Express 와 FireBase 를 통한 서버 구성 및 데이터베이스 제작
+            <div class="mt-4 mb-10 text-base text-gray-600">
+              <strong>학력:</strong> 명지대학교 정보통신공학과 학사
+            </div>
+            <div class="tech-skills">
+              <span class="font-600 text-gray-600">기술스택:</span>
+              <span class="tech-badge">React</span>
+              <span class="tech-badge">TypeScript</span>
+              <span class="tech-badge">Next.js</span>
             </div>
           </div>
         </div>
+        <div>
+          <img src="profile.jpg" alt="프로필 사진" class="profile-image" />
+        </div>
+      </header>
 
-        <section class="page-break">
-          <h2 class="section-title flex items-center page-break pt-10">
-            <i class="fas fa-bolt w-6 h-6 mr-2 text-sky-600"></i>
-            성능 최적화에 대한 열정
-          </h2>
-          <div class="highlight">
-            <h3 class="font-semibold text-lg mb-3">
-              초기로딩(FCP) 속도 최적화 전략 및 데이터 상태관리의 최적화
-            </h3>
+      <section>
+        <h2 class="section-title flex items-center">
+          <i class="fas fa-user w-6 h-6 mr-2 text-sky-600"></i>
+          소개
+        </h2>
+        <p>
+          안녕하세요.
+          <strong>사용자 중심의 웹 경험을 고민하며 성장해온 </strong>
+          한상우입니다. 저는 개발자이자 사용자로써 일상에서 느낀 웹의 불편함을
+          개발을 통해 개선해보고자, 사용자 관점에서 문 제를 정의하고 해결하는
+          방법을 꾸준히 고민해왔습니다. 단순한 UI 구현을 넘어서,
+          <strong>실제 사용자 경험과 성능을 고려한 개발에 관심이 많으며 </strong
+          >, 이러한 고민은 제가 프론트엔드를 선택한 이유이기도 합니다. 또한,
+          <strong
+            >개발자로서 동료들과의 소통을 통해 개발자 경험(DX)을 함께
+            향상</strong
+          >시키는 것도 중요하게 생각하여 항상 사용자와 팀 모두에게 이로운 방향을
+          고민합니다 아직은 성장 중인 단계이지만,
+          <strong> “오늘의 코드는 내일의 레거시다” </strong>라는 마음으로, UX와
+          DX를 함께 고민하는 프론트엔드 개발자로 자리 잡기 위해 꾸준히 실천하고
+          있습니다
+        </p>
+      </section>
 
-            <h4 class="font-semibold mb-2">
-              Next.js SSR/SSG 전략적 활용으로 로딩 성능 혁신
-            </h4>
-            <div class="list-item">
-              최근 프로젝트에서 라이트하우스 측정 결과 FCP 성능 50% 향상
-            </div>
-            <div class="list-item">
-              서버사이드 렌더링을 통한 빠른 초기렌더링 구성 후 적절한 CSR 과 SSG
-              전략 사용으로 초기로딩 개선에 따른 사용자 경험 향상 피드백
-            </div>
+      <div>
+        <h2 class="section-title flex items-center mt-5">
+          <i class="fas fa-bolt w-6 h-6 mr-2 text-sky-600"></i>
+          주요 강점
+        </h2>
+        <div class="highlight">
+          <h3 class="font-semibold text-lg mb-3">
+            1. 사용자 중심의 UI/UX 설계
+          </h3>
 
-            <h4 class="font-semibold mb-2">
-              프리패칭 및 캐싱을 통한 고도화 작업
-            </h4>
-            <div class="list-item">
-              구글 애널리틱스로 얻은 사용자 행동 예측을 기반으로 사용자가
-              자주이용하는 페이지를 프리패칭을 통하여 FCP를 최적화 하여 사용자
-              경험 향상
-            </div>
-            <div class="list-item">
-              링크 호버시 프리패칭 구성 및 리액트 쿼리를 활용한 적절한 캐싱을
-              통해 불필요한 데이터 통신을 최소화 하여 서버의 부담 최소화
-            </div>
-
-            <h4 class="font-semibold mb-2">웹 폰트 및 이미지 최적화</h4>
-            <div class="list-item">
-              WOFF2 포맷 우선적용으로 폰트로딩 및 WEBP 포맷을 활용한 이미지
-              최적화
-            </div>
-            <div class="list-item">
-              lazy Loading을 이용하여 모든 콘텐츠를 한 번에 로드하지 않고
-              사용자가 실제로 보거나 상호작용할 때만 이미지를 로딩
-            </div>
-
-            <h4 class="font-semibold mb-2">라우트 기반의 스플리팅 사용</h4>
-            <div class="list-item">
-              HOC 및 적절한 커스텀 훅을 사용하여 불필요한 코드 로딩을 최소화
-              하여 초기 번들사이즈를 감소시고 어플리케이션의 성능을 극대화 시킴
-            </div>
-            <div class="list-item">
-              사용자가 실제로 필요로하는 컴포넌트만 동적으로 로드하여 성능을
-              최적화 시킴 webPack의 Dynamic Import 및 react.Lazy 와 같은 코드
-              스플리팅 활용
-            </div>
-
-            <h4 class="font-semibold mb-2">클라이언트/서버컴포넌트의 최적화</h4>
-            <div class="list-item">
-              서버사이드렌더링과 클라이언트 사이드 렌더링의 적절한 활용으로 서버
-              사이드 렌더링만 사용했을시보다 서버의 부하를 30% 감소
-            </div>
-
-            <h4 class="font-semibold mb-2">
-              리액트 쿼리를 통한 데이터 패칭 최적화
-            </h4>
-            <div class="list-item">
-              동일한 쿼리키를 활용함으로써 중복된 데이터 호출을 최소화 하여
-              서버의 부하를 줄이고 불필요한 데이터 통신을 횟수를 평균 5회 감소
-            </div>
-            <div class="list-item">
-              낙관적업데이트와 실시간 데이터 동기화를 통하여 서버상태와
-              클라이언트 상태의 불일치를 줄이며 사용자에게 빈화면을 제공하지
-              않음
-            </div>
-          </div>
-        </section>
-
-        <section>
-          <h2 class="section-title flex items-center">
-            <i class="fas fa-code w-6 h-6 mr-2 text-sky-600"></i>
-            프로젝트
-          </h2>
-
-          <div class="highlight">
-            <h3 class="font-semibold text-lg mb-3">
-              GrowFolio (2024.08 - 2024.12)
-            </h3>
-            <div class="project-image-container">
-              <img
-                src="growfolio.png"
-                alt="growFolio 프로젝트 스크린샷"
-                class="project-image"
-              />
-            </div>
-            <p class="text-gray-600 mb-2">
-              실제 주식 데이터를 기반으로한 가상 투자 및 투자 설계 포트폴리오
-              플랫폼
-            </p>
-            <p class="text-gray-600 mb-2">
-              <strong>인원:</strong> 프론트엔드 2명, 디자이너 1명, 백엔드 3명 |
-              <strong>역할:</strong> 프론트엔드 리드
-            </p>
-            <p class="text-gray-600 mb-2">
-              <strong>기술스택:</strong> Next.js, TypeScript, zustand,
-              tailwindCss, ReactQuery, MSW
-            </p>
-            <div class="mb-2">
-              <strong>배포주소:</strong>
-              <a href="https://growfolio-nu.vercel.app/"
-                >https://growfolio-nu.vercel.app/</a
-              >
-            </div>
-            <div class="mb-3">
-              <strong>깃허브 주소:</strong>
-              <a href="https://github.com/Online-Investment-Platform/Front_End"
-                >https://github.com/Online-Investment-Platform/Front_End</a
-              >
-            </div>
-
-            <h4 class="font-semibold mb-2">주식 차트 페이지 개발</h4>
-            <div class="list-item">
-              실제 토스 증권에서도 쓰고 있는 Trading View 라이브러리를 통해여
-              실제 트레이딩 차트와 비슷한 환경에서 가상 투자를 할 수 있게 차트를
-              구성하였습니다.
-            </div>
-            <div class="list-item">
-              또한 백엔드에서 실제 주식 API를 통하여 제공되는 실제 가격에서의
-              종가,최고가,최저가 데이터를 토대로 주식투자자들을 위한 이평선
-              그래프도 구현을 하였습니다.
-            </div>
-
-            <h4 class="font-semibold mb-2">
-              사용자 인증 및 토큰 관리 시스템 설계/구현
-              <a
-                href="https://velog.io/@hansw98/next-cookie%EC%82%AC%EC%9A%A9%EA%B8%B0"
-                >제작에대한 블로그 포스트</a
-              >
-            </h4>
-            <div class="list-item">
-              document.cookie를 통하여 클라이언트 컴포넌트에서도 쿠키를
-              가져오려면 http only 속성을 false 로 설정하여야 하여 보안상 좋지
-              않다고 판단하여
-            </div>
-            <div class="list-item">
-              전역상태 관리 툴인 Zustand를 통하여 클라이언트 컴포넌트에서는
-              토큰정보를 zustand 스토어에 저장된 정보를 가져다가 사용하고
-              서버컴포넌트에서는 next cookies 를통하여 접근 할 수 있게하는
-              유틸리티 함수를 제작하였습니다.
-            </div>
-
-            <h4 class="font-semibold mb-2">
-              WebSocket 을 통한 실시간 정보 제공
-            </h4>
-            <div class="list-item">
-              백엔드와 협의 중 초기 개발 단계에서는 일부 데이터들 우선적으로
-              웹소켓을 통하여 구현 한 후 차근차근 진행 하기로 하였습니다.
-            </div>
-            <div class="list-item">
-              그래서 메인페이지에 보여지는 코스피 코스닥 실시간 거래량 순위
-              등락률 순위 데이터를 웹소켓을 활용하여 보여주었습니다.
-            </div>
-            <div class="list-item">
-              웹소켓이 구현에 문제가 생겼을때를 대비하여 인터벌을 걸어 최대한
-              사용자에게 실시간 데이터와 같은 경험을 제공하고 있습니다.
-            </div>
-
-            <h4 class="font-semibold mb-2">MSW를 이용한 개발속도 격차 해소</h4>
-            <div class="list-item">
-              개발 명세서에 대한 리스폰스값고 리퀘스트 값에대한 객체들을 먼저
-              받은후 그 명세서를 토대로 MSW 목서버를 제작하여 서버개설 이전에
-              API 통신작업을 가능하게
-            </div>
-            <div class="list-item">
-              하였고 실제 서버가 열렸을시 baseURL 만 서버의 주소로 바꾸면 그대로
-              사용이 가능하여 목데이터만 사용했을때보다 프론트엔드
-              개발속도를향상시켰습니다.
-            </div>
+          <h4 class="font-semibold mb-2">
+            낙관적 업데이트를 통한 사용자 경험 개선
+            <a
+              href="https://www.notion.so/127be08797b4801fa058c7a9f6060bb2?pvs=4"
+              >적용사례</a
+            >
+          </h4>
+          <div class="list-item">
+            사용자에게 빈 화면을 보여주지 않고 낙관적 업데이트를 통하여 사용자의
+            경험을 개선합니다.
           </div>
 
-          <div class="highlight page-break">
-            <h3 class="font-semibold text-lg mb-3">
-              우주윗미 (2024.07 - 2024.9)
-            </h3>
+          <h4 class="font-semibold mb-2">
+            베타테스트를 통한 사용자와의 소통
+            <a
+              href="https://www.notion.so/127be08797b4801fa058c7a9f6060bb2?pvs=4"
+              >적용사례</a
+            >
+          </h4>
+          <div class="list-item">
+            실제 프로덕션 배포전에 베타버전을 릴리즈 하여 사용자에게 불편한
+            부분을 피드백을 받고 수정후 프로덕션버전을 배포합니다.
+          </div>
+          <div class="list-item">
+            구글 애널리틱스를 활용하여 베타테스트에서 사용자가 자주방문했던
+            페이지를 위주로 우선순위를 잡으며 버그 수정 및 최적화를 진행합니다.
+          </div>
+        </div>
 
-            <div class="project-image-container">
-              <img
-                src="would.png"
-                alt="growFolio 프로젝트 스크린샷"
-                class="project-image"
-              />
-            </div>
-            <p class="text-gray-600 mb-2">
-              모집게시판을 통해 스터디원을 모집하고 스터디의 일정 관리 및
-              투두리스트를 관리할 수 있는 플랫폼
-            </p>
-            <p class="text-gray-600 mb-2">
-              <strong>인원:</strong> 프론트엔드 5명 |
-              <strong>역할:</strong> 프론트엔드 리드
-            </p>
-            <p class="text-gray-600 mb-2">
-              <strong>기술스택:</strong> Next.js, TypeScript, zustand,
-              tailwindCss, ReactQuery, StoryBook, PWA
-            </p>
-            <div class="mb-2">
-              <strong>배포주소:</strong>
-              <a href="https://would-you-with-me.vercel.app/"
-                >https://would-you-with-me.vercel.app/</a
-              >
-            </div>
-            <div class="mb-3">
-              <strong>깃허브 주소:</strong>
-              <a href="https://github.com/sprint6-part4-team3/WouldYouWithMe"
-                >https://github.com/sprint6-part4-team3/WouldYouWithMe</a
-              >
-            </div>
+        <div class="highlight">
+          <h3 class="font-semibold text-lg mb-3">
+            2. 효율적인 코드 관리와 모니터링
+          </h3>
 
-            <h4 class="font-semibold mb-2">
-              Three.js를 활용한 랜딩페이지 구현
-            </h4>
-            <div class="list-item">
-              '우주윗미'의 컨셉에 맞는 Three.js 기반의 3D 우주 배경을 구현하여
-              시각적 매력도를 높이고 사용자의 첫인상을 강화하고 풀페이지
-              스크롤로 구성된 인터랙티브한
-            </div>
-            <div class="list-item">
-              요소를 추가하여 사용자 참여도를 향상시켰습니다.
-            </div>
-
-            <h4 class="font-semibold mb-2">
-              Next.js와 React Query를 활용한 데이터 관리 최적화
-            </h4>
-            <div class="list-item">
-              Next.js의 서버 컴포넌트와 React Query를 효과적으로 조합하여 데이터
-              관리를 최적화했습니다.
-            </div>
-            <div class="list-item">
-              서버 패치를 활용해 초기 로딩 속도를 개선했으며, React Query의
-              프리패치와 낙관적 업데이트를 통해 실시간성과 반응성을
-              향상시켰습니다.
-            </div>
-            <div class="list-item">
-              동일한 쿼리 키를 전략적으로 활용하여 불필요한 API 호출을
-              최소화했습니다.
-              <a
-                href="https://velog.io/@hansw98/ReactQuery-%EC%A0%81%EC%9A%A9%EA%B8%B0"
-                >블로그 포스트</a
-              >
-            </div>
-
-            <h4 class="font-semibold mb-2">
-              Storybook을 통한 개발 효율성 향상
-            </h4>
-            <div class="list-item">
-              Storybook을 도입하여 컴포넌트 단위의 개발과 테스트를
-              효율화했습니다.
-            </div>
-            <div class="list-item">
-              자동 배포 파이프라인을 구축하여 PR마다 업데이트되는 공통 컴포넌트
-              라이브러리를 통해 팀 전체의 개발 생산성을 향상시켰습니다.
-            </div>
-
-            <h4 class="font-semibold mb-2">
-              사용자 경험 향상을 위한 베타테스트와 SEO 최적화
-            </h4>
-            <div class="list-item">
-              SEO 최적화를 위한 메타데이터 전략 수립 및 동적 메타데이터 구현하여
-              각각 페이지에서 페이지에 맞는 메타데이타를 보여주어 SEO 향상을하여
-              라이트하우스 기준 점수를 향상 시켰습니다.
-            </div>
-            <div class="list-item">
-              또한 사용자의 경험을 향상 시키기 위하여 베타테스트를 진행하여 구글
-              설문과 채널톡을 통하여 버그 및 불편한점에 대한 조사를 진행하였고
-              설문에 나온 사용자들이 불편했던점을 토대로 리팩토링을 진행하여
-              실제 프로덕션 모델에서는 사용자들의 만족도를 더 향상 시켰습니다.
-            </div>
-
-            <h4 class="font-semibold mb-2">PWA를 활용한 네이티브 환경 경험</h4>
-            <div class="list-item">
-              PWA를 활용과 모바일과 테블릿 환경을 고려한 반응형작업을 통하여
-              웹사이트임에도 불고하고 네이티브 앱과 같은 환경을 경험할 수 있게
-              함으로써 모바일과 테블릿기기
-            </div>
+          <h4 class="font-semibold mb-2">
+            커스텀 훅과 고차 컴포넌트를 적절히 활용하여 재사용성이 높은 코드를
+            작성을 위한 고민
+            <a
+              href="https://velog.io/@hansw98/%EC%BB%A4%EC%8A%A4%ED%85%80%ED%9B%85-vs-%EA%B3%A0%EC%B0%A8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8"
+              >블로그 링크</a
+            >
+          </h4>
+          <div class="list-item">
+            개발단계 이전 팀원들과의 코드 디자인패턴 및 컨벤션 코드
+            재사용성에대한 회의를 진행후 패턴에 맞춰서 진행
           </div>
 
-          <div class="highlight page-break">
-            <h3 class="font-semibold text-lg mb-3">
-              DevMate (2025.02 - 진행중)
-            </h3>
-            <p class="text-gray-600 mb-2">
-              ChatGPT 와 깃허브 레퍼지토리를 활용한 개발자용 학습 플랫폼
-            </p>
-            <p class="text-gray-600 mb-2"><strong>인원:</strong> 1명</p>
-            <p class="text-gray-600 mb-2">
-              <strong>기술스택:</strong> Next.js, TypeScript, zustand,
-              tailwindCss, ReactQuery, Express, FireBase
-            </p>
-            <div class="mb-2">
-              <strong>배포주소:</strong>
-              <a href="https://dev-study-mate.vercel.app/"
-                >https://dev-study-mate.vercel.app/</a
-              >
-            </div>
-            <div class="mb-3">
-              <strong>깃허브 주소:</strong>
-              프론트:
-              <a href="https://github.com/Han-wo/DevStudy-Mate"
-                >https://github.com/Han-wo/DevStudy-Mate</a
-              ><br />
-              서버:
-              <a href="https://github.com/Han-wo/dev-mate-server"
-                >https://github.com/Han-wo/dev-mate-server</a
-              >
-            </div>
-
-            <h4 class="font-semibold mb-2">
-              Express 와 FireBase를 통한 백엔드 서버 및 데이터베이스 구현
-              <a
-                href="https://velog.io/@hansw98/Next.js-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-Express-%EC%84%9C%EB%B2%84%EB%A5%BC-%EB%B6%84%EB%A6%AC%ED%95%98%EC%97%AC-%EB%B0%B0%ED%8F%AC%ED%95%9C-%EC%9D%B4%EC%9C%A0"
-                >블로그 포스트 1</a
-              >
-              <a
-                href="https://velog.io/@hansw98/Nextjs-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-express-%EC%99%80-%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%A0%81%EC%9A%A9%EA%B8%B0"
-                >블로그 포스트 2
-              </a>
-            </h4>
-            <div class="list-item">
-              효율적인 API 라우팅과 데이터 관리를 위하여 Express 서버를 따로
-              구성하고 express를 이용한 API 라우팅을 통하여 파이어베이스 및 GPT
-              오픈 API 와 연동을 하여 백엔드와 프론트엔드의 개발 환경을 분리하고
-              Nextjs 의 자체 라우팅과 서버리스에 오는 응답시간 초과로 인한
-              504에러와 502에러를 해결하였습니다.
-            </div>
-            <div class="list-item">
-              또한 서버와 클라이너트를 완벽히 분리하여 서버에서 필요한 API 토큰
-              정보 및 파이어베이스 토큰 정보를 숨길 수 있었습니다.
-            </div>
-            <div class="list-item">
-              또한 파이어 베이스를 통하여 데이터 베이스를 구축하던중 더욱
-              효율적인 데이터베이스 구조를 위하여 고민하여 계층적 데이터 구조를
-              활용하여 불필요한 데이터 필터링을 줄이고 데이터의 구조 또한 더욱
-              직관적으로 바꿔었습니다. 그렇게 하여 데이터 필터링을 줄여 대용량
-              데이터를 처리하고 데이터를 가져오는데 기존 구조에 비하여 5초이상
-              빠르게 처리하고 불러올 수 있었습니다.
-            </div>
-
-            <h4 class="font-semibold mb-2">GitHub API를 통합 시스템</h4>
-            <div class="list-item">
-              GitHub API와 OAuth를 활용한 저장소 탐색 및 파일 관리 시스템
-              구축하였습니다. 깃허브 계정으로 로그인 한 후 토큰 기반 인증 및
-              권한 관리 시스템 HTTP-only 쿠키를 활용한 보안 강화를 하였고 해당
-              계정 사용자의 정보를 불러와 레퍼지토리에 대하여 파일 디렉토리
-              구조를 시각화 하고 해당 파일 미리보기 구현을 하였습니다.
-            </div>
-
-            <h4 class="font-semibold mb-2">
-              Open AI API를 이용한 퀴즈 시스템 및 학습노트 시스템 구현
-            </h4>
-            <div class="list-item">
-              OpenAI API를 활용한 코드 및 문서 분석 시스템 구현을 하였습니다.
-              파일 유형(코드/마크다운)에 따른 맞춤형 분석을 진행하고 학습
-              포인트, 기술 스택, 코드 최적화 제안 제공게 프롬포트를
-              구성하였습니다. 또한 적절한 프롬프트 엔지니어링을 통한 결과 품질
-              향상을 시켰고 분석이 오래 걸리는 특성상 분석단게를 모달을 통하여
-              시각화로 사용자 경험 개선하였습니다.
-            </div>
-            <div class="list-item">
-              학습 효과를 높이기 위한 자동 생성 퀴즈 시스템을 구현 하였습니다.
-              각각 퀴즈에 대한 모범 답안 또한 Open AI를 통하여 보여주며 단답형과
-              객관식 문제는 자동 채점 기능을 넣었고 단답형 문제는 유사 답안까지
-              정답으로 인지하는 프롬포트를 구성하였습니다.
-            </div>
-            <div class="list-item">
-              서술형에서는 모범 답안 제공을하고 사용자가 직접 본인의 답안과
-              모범답안을 비교 할 수 있게 하였습니다.
-            </div>
+          <h4 class="font-semibold mb-2">개발환경에서의 모니터링 및 피드백</h4>
+          <div class="list-item">
+            웹 개발자 도구와 리액트 developer Tool 과 같은 성능 모니터링 도구를
+            이용하여 불필요한 리렌더링이 되는 컴포넌트와 불필요한 데이터 페칭을
+            줄이기위한 노력
           </div>
-        </section>
-
-        <section>
-          <h2 class="section-title flex items-center pt-10">
-            <i class="fas fa-users w-6 h-6 mr-2 text-sky-600"></i>
-            협업 및 커뮤니케이션
-          </h2>
-          <div class="highlight">
-            <h3 class="font-semibold text-lg mb-3">
-              테니지먼트 기반 강점을 살린 커뮤니케이션(외교, 동기부여)
-            </h3>
-
-            <h4 class="font-semibold mb-2">테니지먼트 검사 기반 협업 스타일</h4>
-            <div class="list-item">
-              개인의 강점을 기반으로 한 효과적인 팀 협업 접근 → 자신의 고유한
-              협업 스타일 이해 및 활용 → 팀 내 개인의 강점 극대화 및 상호 보완
-            </div>
-
-            <h4 class="font-semibold mb-2">효과적인 팀 커뮤니케이션</h4>
-            <div class="list-item">
-              데일리 스크럼과 KTP(Keep Try Problem) 회고를 통한 지속적인 팀 소통
-            </div>
-            <div class="list-item">
-              팀원들의 강점 파악 및 적절한 업무 분배로 팀 생산성 향상 → 팀 내
-              의사소통 만족도 개선
-            </div>
-
-            <h4 class="font-semibold mb-2">코드 리뷰 프로세스 개선</h4>
-            <div class="list-item">
-              리뷰 중요도 분류 및 PR 우선순위 체계화 → 건설적이고 명확한 피드백
-              제공 → 마지막 팀원 리뷰에서 리더십과 소통 능력 인정
-            </div>
-
-            <h4 class="font-semibold mb-2">협업 문화 기여</h4>
-            <div class="list-item">
-              열린 소통과 상호 존중의 팀 문화 조성 → 팀원들 간 신뢰 관계 구축 →
-              긍정적이고 생산적인 업무 환경 창출 → 팀원들의 강점을 파악하고
-              적절한 업무 분배를 통해 팀 전체 생산성 향상
-            </div>
-
-            <h4 class="font-semibold mb-2">외교적 역량</h4>
-            <div class="list-item">팀 내외의 효과적인 네트워크 구축</div>
-            <div class="list-item">
-              원활한 의사소통을 통한 프로젝트 진행 원활화
-            </div>
+          <div class="list-item">
+            크롬 개발자 도구를 활용한 지속적인 성능 모니터링으로 bottleneck을
+            식별하고 개선했습니다
           </div>
-        </section>
+        </div>
 
-        <section>
-          <h2 class="section-title flex items-center">
-            <i class="fas fa-book w-6 h-6 mr-2 text-sky-600"></i>
-            미래 목표 및 비전
-          </h2>
-          <div class="highlight">
-            <div class="list-item">
-              복잡한 상태 관리와 대규모 애플리케이션 아키텍처 설계에 대한 깊이
-              있는 이해 도모
-            </div>
-            <div class="list-item">
-              코드 리뷰 문화 정착 및 주니어 개발자 멘토링을 통한 팀 전체의 성장
-              도모
-            </div>
-            <div class="list-item">
-              개발자로서 사용자 경험뿐만 아니라 개발자의 경험을 향상시킬 수 있는
-              개발자가 되고자 함
-            </div>
-            <div class="list-item">
-              오픈 소스로 이루어진 라이브러리 개발에 대한 참여 및 학습
-            </div>
-          </div>
-        </section>
+        <div class="highlight">
+          <h3 class="font-semibold text-lg mb-3">
+            3. 개발자 경험 향상을 위한 노력
+          </h3>
 
-        <section>
-          <h2 class="section-title flex items-center">
-            <i class="fas fa-graduation-cap w-6 h-6 mr-2 text-sky-600"></i>
-            지속적인 학습
-          </h2>
-          <div class="highlight">
-            <div class="list-item">
-              SSR과 SSG: 모던 리액트 딥다이브 스터디를 통해 리액트와 Next.js
-              심화 학습
-            </div>
-            <div class="list-item">
-              마이크로 프론트엔드 아키텍처: 확장 가능하고 유지보수 용이한 시스템
-              구축을 목표로 연구 중
-            </div>
-            <div class="list-item">
-              Progressive Web Apps (PWA): 오프라인 기능과 네이티브 앱과 유사한
-              사용자 경험 제공 방법 학습중
-            </div>
-            <div class="list-item">
-              서버/클라이언트 컴포넌트 최적화: next-cookies의 server 컴포넌트와
-              client 컴포넌트 사용에 대한 고민 -
-              <a
-                href="https://velog.io/@hansw98/next-cookie%EC%82%AC%EC%9A%A9%EA%B8%B0"
-                >블로그 포스트</a
-              >
-            </div>
-            <div class="list-item">
-              리액트의 내부적인 동작 및 동작원리에 대한 학습후 블로그 포스팅 중
-            </div>
+          <h4 class="font-semibold mb-2">
+            MSW를 활용 서버 배포 이전에서의 개발자 경험 향상
+            <a
+              href="https://www.notion.so/MSW-127be08797b480c4a930fe21063d0fce?pvs=4"
+              >적용사례</a
+            >
+          </h4>
+          <div class="list-item">
+            MSW를 이용하여 백엔드 명세서와의 동일한 데이터 구조를 가지고 개발을
+            진행하면서 개발 속도를 맞추고 백엔드 개발자와의 소통을 향상 시키며
+            수정된 부분 또한 바로바로 적용가능하여 백엔드와의 간극을 줄여줌
           </div>
-        </section>
-      </main>
-    </body>
-  </html>
-</section>
+          <div class="list-item">
+            불필요한 mock 데이터를 이용했던 코드가 아닌 서버배포 후 서버주소로만
+            변경하면 되어 프론트엔드 개발속도 향상 및 불필요한 작업을 줄여줌
+          </div>
+
+          <h4 class="font-semibold mb-1">다양한 도구 활용</h4>
+          <div class="list-item">
+            StoryBook 과 크로마틱을 통한 UI 테스트 자동배포로 UI 테스트 및
+            협업에서 사용되는 공용 컴포넌트에 대한 소통을 향상 시키며 불필요한
+            컴포넌트 디자인페이지를 제작하지 않아도 됨
+          </div>
+          <div class="list-item">
+            깃허브 액션을 활용한 자동 배포 및 PR별로의 배포환경 주소를 통한 실
+            배포전 배포환경에서 테스트 가능
+          </div>
+          <div class="list-item">
+            hursky 와 커밋 린트를 활용하여 오류를 최소화하며 팀원들과의 의사소통
+            향상에 도움
+          </div>
+          <div class="list-item">
+            Docker를 활용한 개발환경 표준화 및 배포 프로세스 간소화 및 빌드속도
+            향상 -
+            <a
+              href="https://velog.io/@hansw98/Next.jsNextjs-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%8F%84%EC%BB%A4%EB%A1%9C-%EB%B9%8C%EB%93%9C%ED%95%98%EA%B8%B0"
+              >적용사례</a
+            >
+          </div>
+          <div class="list-item">
+            Express 와 FireBase 를 통한 서버 구성 및 데이터베이스 제작
+          </div>
+        </div>
+      </div>
+
+      <section class="page-break">
+        <h2 class="section-title flex items-center page-break pt-10">
+          <i class="fas fa-bolt w-6 h-6 mr-2 text-sky-600"></i>
+          성능 최적화에 대한 열정
+        </h2>
+        <div class="highlight">
+          <h3 class="font-semibold text-lg mb-3">
+            초기로딩(FCP) 속도 최적화 전략 및 데이터 상태관리의 최적화
+          </h3>
+
+          <h4 class="font-semibold mb-2">
+            Next.js SSR/SSG 전략적 활용으로 로딩 성능 혁신
+          </h4>
+          <div class="list-item">
+            최근 프로젝트에서 라이트하우스 측정 결과 FCP 성능 50% 향상
+          </div>
+          <div class="list-item">
+            서버사이드 렌더링을 통한 빠른 초기렌더링 구성 후 적절한 CSR 과 SSG
+            전략 사용으로 초기로딩 개선에 따른 사용자 경험 향상 피드백
+          </div>
+
+          <h4 class="font-semibold mb-2">
+            프리패칭 및 캐싱을 통한 고도화 작업
+          </h4>
+          <div class="list-item">
+            구글 애널리틱스로 얻은 사용자 행동 예측을 기반으로 사용자가
+            자주이용하는 페이지를 프리패칭을 통하여 FCP를 최적화 하여 사용자
+            경험 향상
+          </div>
+          <div class="list-item">
+            링크 호버시 프리패칭 구성 및 리액트 쿼리를 활용한 적절한 캐싱을 통해
+            불필요한 데이터 통신을 최소화 하여 서버의 부담 최소화
+          </div>
+
+          <h4 class="font-semibold mb-2">웹 폰트 및 이미지 최적화</h4>
+          <div class="list-item">
+            WOFF2 포맷 우선적용으로 폰트로딩 및 WEBP 포맷을 활용한 이미지 최적화
+          </div>
+          <div class="list-item">
+            lazy Loading을 이용하여 모든 콘텐츠를 한 번에 로드하지 않고 사용자가
+            실제로 보거나 상호작용할 때만 이미지를 로딩
+          </div>
+
+          <h4 class="font-semibold mb-2">라우트 기반의 스플리팅 사용</h4>
+          <div class="list-item">
+            HOC 및 적절한 커스텀 훅을 사용하여 불필요한 코드 로딩을 최소화 하여
+            초기 번들사이즈를 감소시고 어플리케이션의 성능을 극대화 시킴
+          </div>
+          <div class="list-item">
+            사용자가 실제로 필요로하는 컴포넌트만 동적으로 로드하여 성능을
+            최적화 시킴 webPack의 Dynamic Import 및 react.Lazy 와 같은 코드
+            스플리팅 활용
+          </div>
+
+          <h4 class="font-semibold mb-2">클라이언트/서버컴포넌트의 최적화</h4>
+          <div class="list-item">
+            서버사이드렌더링과 클라이언트 사이드 렌더링의 적절한 활용으로 서버
+            사이드 렌더링만 사용했을시보다 서버의 부하를 30% 감소
+          </div>
+
+          <h4 class="font-semibold mb-2">
+            리액트 쿼리를 통한 데이터 패칭 최적화
+          </h4>
+          <div class="list-item">
+            동일한 쿼리키를 활용함으로써 중복된 데이터 호출을 최소화 하여 서버의
+            부하를 줄이고 불필요한 데이터 통신을 횟수를 평균 5회 감소
+          </div>
+          <div class="list-item">
+            낙관적업데이트와 실시간 데이터 동기화를 통하여 서버상태와 클라이언트
+            상태의 불일치를 줄이며 사용자에게 빈화면을 제공하지 않음
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title flex items-center">
+          <i class="fas fa-code w-6 h-6 mr-2 text-sky-600"></i>
+          프로젝트
+        </h2>
+
+        <div class="highlight">
+          <h3 class="font-semibold text-lg mb-3">
+            GrowFolio (2024.08 - 2024.12)
+          </h3>
+          <div class="project-image-container">
+            <img
+              src="growfolio.png"
+              alt="growFolio 프로젝트 스크린샷"
+              class="project-image"
+            />
+          </div>
+          <p class="text-gray-600 mb-2">
+            실제 주식 데이터를 기반으로한 가상 투자 및 투자 설계 포트폴리오
+            플랫폼
+          </p>
+          <p class="text-gray-600 mb-2">
+            <strong>인원:</strong> 프론트엔드 2명, 디자이너 1명, 백엔드 3명 |
+            <strong>역할:</strong> 프론트엔드 리드
+          </p>
+          <p class="text-gray-600 mb-2">
+            <strong>기술스택:</strong> Next.js, TypeScript, zustand,
+            tailwindCss, ReactQuery, MSW
+          </p>
+          <div class="mb-2">
+            <strong>배포주소:</strong>
+            <a href="https://growfolio-nu.vercel.app/"
+              >https://growfolio-nu.vercel.app/</a
+            >
+          </div>
+          <div class="mb-3">
+            <strong>깃허브 주소:</strong>
+            <a href="https://github.com/Online-Investment-Platform/Front_End"
+              >https://github.com/Online-Investment-Platform/Front_End</a
+            >
+          </div>
+
+          <h4 class="font-semibold mb-2">주식 차트 페이지 개발</h4>
+          <div class="list-item">
+            실제 토스 증권에서도 쓰고 있는 Trading View 라이브러리를 통해여 실제
+            트레이딩 차트와 비슷한 환경에서 가상 투자를 할 수 있게 차트를
+            구성하였습니다.
+          </div>
+          <div class="list-item">
+            또한 백엔드에서 실제 주식 API를 통하여 제공되는 실제 가격에서의
+            종가,최고가,최저가 데이터를 토대로 주식투자자들을 위한 이평선
+            그래프도 구현을 하였습니다.
+          </div>
+
+          <h4 class="font-semibold mb-2">
+            사용자 인증 및 토큰 관리 시스템 설계/구현
+            <a
+              href="https://velog.io/@hansw98/next-cookie%EC%82%AC%EC%9A%A9%EA%B8%B0"
+              >제작에대한 블로그 포스트</a
+            >
+          </h4>
+          <div class="list-item">
+            document.cookie를 통하여 클라이언트 컴포넌트에서도 쿠키를 가져오려면
+            http only 속성을 false 로 설정하여야 하여 보안상 좋지 않다고
+            판단하여
+          </div>
+          <div class="list-item">
+            전역상태 관리 툴인 Zustand를 통하여 클라이언트 컴포넌트에서는
+            토큰정보를 zustand 스토어에 저장된 정보를 가져다가 사용하고
+            서버컴포넌트에서는 next cookies 를통하여 접근 할 수 있게하는
+            유틸리티 함수를 제작하였습니다.
+          </div>
+
+          <h4 class="font-semibold mb-2">WebSocket 을 통한 실시간 정보 제공</h4>
+          <div class="list-item">
+            백엔드와 협의 중 초기 개발 단계에서는 일부 데이터들 우선적으로
+            웹소켓을 통하여 구현 한 후 차근차근 진행 하기로 하였습니다.
+          </div>
+          <div class="list-item">
+            그래서 메인페이지에 보여지는 코스피 코스닥 실시간 거래량 순위 등락률
+            순위 데이터를 웹소켓을 활용하여 보여주었습니다.
+          </div>
+          <div class="list-item">
+            웹소켓이 구현에 문제가 생겼을때를 대비하여 인터벌을 걸어 최대한
+            사용자에게 실시간 데이터와 같은 경험을 제공하고 있습니다.
+          </div>
+
+          <h4 class="font-semibold mb-2">MSW를 이용한 개발속도 격차 해소</h4>
+          <div class="list-item">
+            개발 명세서에 대한 리스폰스값고 리퀘스트 값에대한 객체들을 먼저
+            받은후 그 명세서를 토대로 MSW 목서버를 제작하여 서버개설 이전에 API
+            통신작업을 가능하게
+          </div>
+          <div class="list-item">
+            하였고 실제 서버가 열렸을시 baseURL 만 서버의 주소로 바꾸면 그대로
+            사용이 가능하여 목데이터만 사용했을때보다 프론트엔드
+            개발속도를향상시켰습니다.
+          </div>
+        </div>
+
+        <div class="highlight page-break">
+          <h3 class="font-semibold text-lg mb-3">
+            우주윗미 (2024.07 - 2024.9)
+          </h3>
+
+          <div class="project-image-container">
+            <img
+              src="would.png"
+              alt="growFolio 프로젝트 스크린샷"
+              class="project-image"
+            />
+          </div>
+          <p class="text-gray-600 mb-2">
+            모집게시판을 통해 스터디원을 모집하고 스터디의 일정 관리 및
+            투두리스트를 관리할 수 있는 플랫폼
+          </p>
+          <p class="text-gray-600 mb-2">
+            <strong>인원:</strong> 프론트엔드 5명 |
+            <strong>역할:</strong> 프론트엔드 리드
+          </p>
+          <p class="text-gray-600 mb-2">
+            <strong>기술스택:</strong> Next.js, TypeScript, zustand,
+            tailwindCss, ReactQuery, StoryBook, PWA
+          </p>
+          <div class="mb-2">
+            <strong>배포주소:</strong>
+            <a href="https://would-you-with-me.vercel.app/"
+              >https://would-you-with-me.vercel.app/</a
+            >
+          </div>
+          <div class="mb-3">
+            <strong>깃허브 주소:</strong>
+            <a href="https://github.com/sprint6-part4-team3/WouldYouWithMe"
+              >https://github.com/sprint6-part4-team3/WouldYouWithMe</a
+            >
+          </div>
+
+          <h4 class="font-semibold mb-2">Three.js를 활용한 랜딩페이지 구현</h4>
+          <div class="list-item">
+            '우주윗미'의 컨셉에 맞는 Three.js 기반의 3D 우주 배경을 구현하여
+            시각적 매력도를 높이고 사용자의 첫인상을 강화하고 풀페이지 스크롤로
+            구성된 인터랙티브한
+          </div>
+          <div class="list-item">
+            요소를 추가하여 사용자 참여도를 향상시켰습니다.
+          </div>
+
+          <h4 class="font-semibold mb-2">
+            Next.js와 React Query를 활용한 데이터 관리 최적화
+          </h4>
+          <div class="list-item">
+            Next.js의 서버 컴포넌트와 React Query를 효과적으로 조합하여 데이터
+            관리를 최적화했습니다.
+          </div>
+          <div class="list-item">
+            서버 패치를 활용해 초기 로딩 속도를 개선했으며, React Query의
+            프리패치와 낙관적 업데이트를 통해 실시간성과 반응성을
+            향상시켰습니다.
+          </div>
+          <div class="list-item">
+            동일한 쿼리 키를 전략적으로 활용하여 불필요한 API 호출을
+            최소화했습니다.
+            <a
+              href="https://velog.io/@hansw98/ReactQuery-%EC%A0%81%EC%9A%A9%EA%B8%B0"
+              >블로그 포스트</a
+            >
+          </div>
+
+          <h4 class="font-semibold mb-2">Storybook을 통한 개발 효율성 향상</h4>
+          <div class="list-item">
+            Storybook을 도입하여 컴포넌트 단위의 개발과 테스트를 효율화했습니다.
+          </div>
+          <div class="list-item">
+            자동 배포 파이프라인을 구축하여 PR마다 업데이트되는 공통 컴포넌트
+            라이브러리를 통해 팀 전체의 개발 생산성을 향상시켰습니다.
+          </div>
+
+          <h4 class="font-semibold mb-2">
+            사용자 경험 향상을 위한 베타테스트와 SEO 최적화
+          </h4>
+          <div class="list-item">
+            SEO 최적화를 위한 메타데이터 전략 수립 및 동적 메타데이터 구현하여
+            각각 페이지에서 페이지에 맞는 메타데이타를 보여주어 SEO 향상을하여
+            라이트하우스 기준 점수를 향상 시켰습니다.
+          </div>
+          <div class="list-item">
+            또한 사용자의 경험을 향상 시키기 위하여 베타테스트를 진행하여 구글
+            설문과 채널톡을 통하여 버그 및 불편한점에 대한 조사를 진행하였고
+            설문에 나온 사용자들이 불편했던점을 토대로 리팩토링을 진행하여 실제
+            프로덕션 모델에서는 사용자들의 만족도를 더 향상 시켰습니다.
+          </div>
+
+          <h4 class="font-semibold mb-2">PWA를 활용한 네이티브 환경 경험</h4>
+          <div class="list-item">
+            PWA를 활용과 모바일과 테블릿 환경을 고려한 반응형작업을 통하여
+            웹사이트임에도 불고하고 네이티브 앱과 같은 환경을 경험할 수 있게
+            함으로써 모바일과 테블릿기기
+          </div>
+        </div>
+
+        <div class="highlight page-break">
+          <h3 class="font-semibold text-lg mb-3">DevMate (2025.02 - 진행중)</h3>
+          <p class="text-gray-600 mb-2">
+            ChatGPT 와 깃허브 레퍼지토리를 활용한 개발자용 학습 플랫폼
+          </p>
+          <p class="text-gray-600 mb-2"><strong>인원:</strong> 1명</p>
+          <p class="text-gray-600 mb-2">
+            <strong>기술스택:</strong> Next.js, TypeScript, zustand,
+            tailwindCss, ReactQuery, Express, FireBase
+          </p>
+          <div class="mb-2">
+            <strong>배포주소:</strong>
+            <a href="https://dev-study-mate.vercel.app/"
+              >https://dev-study-mate.vercel.app/</a
+            >
+          </div>
+          <div class="mb-3">
+            <strong>깃허브 주소:</strong>
+            프론트:
+            <a href="https://github.com/Han-wo/DevStudy-Mate"
+              >https://github.com/Han-wo/DevStudy-Mate</a
+            ><br />
+            서버:
+            <a href="https://github.com/Han-wo/dev-mate-server"
+              >https://github.com/Han-wo/dev-mate-server</a
+            >
+          </div>
+
+          <h4 class="font-semibold mb-2">
+            Express 와 FireBase를 통한 백엔드 서버 및 데이터베이스 구현
+            <a
+              href="https://velog.io/@hansw98/Next.js-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-Express-%EC%84%9C%EB%B2%84%EB%A5%BC-%EB%B6%84%EB%A6%AC%ED%95%98%EC%97%AC-%EB%B0%B0%ED%8F%AC%ED%95%9C-%EC%9D%B4%EC%9C%A0"
+              >블로그 포스트 1</a
+            >
+            <a
+              href="https://velog.io/@hansw98/Nextjs-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-express-%EC%99%80-%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%A0%81%EC%9A%A9%EA%B8%B0"
+              >블로그 포스트 2
+            </a>
+          </h4>
+          <div class="list-item">
+            효율적인 API 라우팅과 데이터 관리를 위하여 Express 서버를 따로
+            구성하고 express를 이용한 API 라우팅을 통하여 파이어베이스 및 GPT
+            오픈 API 와 연동을 하여 백엔드와 프론트엔드의 개발 환경을 분리하고
+            Nextjs 의 자체 라우팅과 서버리스에 오는 응답시간 초과로 인한
+            504에러와 502에러를 해결하였습니다.
+          </div>
+          <div class="list-item">
+            또한 서버와 클라이너트를 완벽히 분리하여 서버에서 필요한 API 토큰
+            정보 및 파이어베이스 토큰 정보를 숨길 수 있었습니다.
+          </div>
+          <div class="list-item">
+            또한 파이어 베이스를 통하여 데이터 베이스를 구축하던중 더욱 효율적인
+            데이터베이스 구조를 위하여 고민하여 계층적 데이터 구조를 활용하여
+            불필요한 데이터 필터링을 줄이고 데이터의 구조 또한 더욱 직관적으로
+            바꿔었습니다. 그렇게 하여 데이터 필터링을 줄여 대용량 데이터를
+            처리하고 데이터를 가져오는데 기존 구조에 비하여 5초이상 빠르게
+            처리하고 불러올 수 있었습니다.
+          </div>
+
+          <h4 class="font-semibold mb-2">GitHub API를 통합 시스템</h4>
+          <div class="list-item">
+            GitHub API와 OAuth를 활용한 저장소 탐색 및 파일 관리 시스템
+            구축하였습니다. 깃허브 계정으로 로그인 한 후 토큰 기반 인증 및 권한
+            관리 시스템 HTTP-only 쿠키를 활용한 보안 강화를 하였고 해당 계정
+            사용자의 정보를 불러와 레퍼지토리에 대하여 파일 디렉토리 구조를
+            시각화 하고 해당 파일 미리보기 구현을 하였습니다.
+          </div>
+
+          <h4 class="font-semibold mb-2">
+            Open AI API를 이용한 퀴즈 시스템 및 학습노트 시스템 구현
+          </h4>
+          <div class="list-item">
+            OpenAI API를 활용한 코드 및 문서 분석 시스템 구현을 하였습니다. 파일
+            유형(코드/마크다운)에 따른 맞춤형 분석을 진행하고 학습 포인트, 기술
+            스택, 코드 최적화 제안 제공게 프롬포트를 구성하였습니다. 또한 적절한
+            프롬프트 엔지니어링을 통한 결과 품질 향상을 시켰고 분석이 오래
+            걸리는 특성상 분석단게를 모달을 통하여 시각화로 사용자 경험
+            개선하였습니다.
+          </div>
+          <div class="list-item">
+            학습 효과를 높이기 위한 자동 생성 퀴즈 시스템을 구현 하였습니다.
+            각각 퀴즈에 대한 모범 답안 또한 Open AI를 통하여 보여주며 단답형과
+            객관식 문제는 자동 채점 기능을 넣었고 단답형 문제는 유사 답안까지
+            정답으로 인지하는 프롬포트를 구성하였습니다.
+          </div>
+          <div class="list-item">
+            서술형에서는 모범 답안 제공을하고 사용자가 직접 본인의 답안과
+            모범답안을 비교 할 수 있게 하였습니다.
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title flex items-center pt-10">
+          <i class="fas fa-users w-6 h-6 mr-2 text-sky-600"></i>
+          협업 및 커뮤니케이션
+        </h2>
+        <div class="highlight">
+          <h3 class="font-semibold text-lg mb-3">
+            테니지먼트 기반 강점을 살린 커뮤니케이션(외교, 동기부여)
+          </h3>
+
+          <h4 class="font-semibold mb-2">테니지먼트 검사 기반 협업 스타일</h4>
+          <div class="list-item">
+            개인의 강점을 기반으로 한 효과적인 팀 협업 접근 → 자신의 고유한 협업
+            스타일 이해 및 활용 → 팀 내 개인의 강점 극대화 및 상호 보완
+          </div>
+
+          <h4 class="font-semibold mb-2">효과적인 팀 커뮤니케이션</h4>
+          <div class="list-item">
+            데일리 스크럼과 KTP(Keep Try Problem) 회고를 통한 지속적인 팀 소통
+          </div>
+          <div class="list-item">
+            팀원들의 강점 파악 및 적절한 업무 분배로 팀 생산성 향상 → 팀 내
+            의사소통 만족도 개선
+          </div>
+
+          <h4 class="font-semibold mb-2">코드 리뷰 프로세스 개선</h4>
+          <div class="list-item">
+            리뷰 중요도 분류 및 PR 우선순위 체계화 → 건설적이고 명확한 피드백
+            제공 → 마지막 팀원 리뷰에서 리더십과 소통 능력 인정
+          </div>
+
+          <h4 class="font-semibold mb-2">협업 문화 기여</h4>
+          <div class="list-item">
+            열린 소통과 상호 존중의 팀 문화 조성 → 팀원들 간 신뢰 관계 구축 →
+            긍정적이고 생산적인 업무 환경 창출 → 팀원들의 강점을 파악하고 적절한
+            업무 분배를 통해 팀 전체 생산성 향상
+          </div>
+
+          <h4 class="font-semibold mb-2">외교적 역량</h4>
+          <div class="list-item">팀 내외의 효과적인 네트워크 구축</div>
+          <div class="list-item">
+            원활한 의사소통을 통한 프로젝트 진행 원활화
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title flex items-center">
+          <i class="fas fa-book w-6 h-6 mr-2 text-sky-600"></i>
+          미래 목표 및 비전
+        </h2>
+        <div class="highlight">
+          <div class="list-item">
+            복잡한 상태 관리와 대규모 애플리케이션 아키텍처 설계에 대한 깊이
+            있는 이해 도모
+          </div>
+          <div class="list-item">
+            코드 리뷰 문화 정착 및 주니어 개발자 멘토링을 통한 팀 전체의 성장
+            도모
+          </div>
+          <div class="list-item">
+            개발자로서 사용자 경험뿐만 아니라 개발자의 경험을 향상시킬 수 있는
+            개발자가 되고자 함
+          </div>
+          <div class="list-item">
+            오픈 소스로 이루어진 라이브러리 개발에 대한 참여 및 학습
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title flex items-center">
+          <i class="fas fa-graduation-cap w-6 h-6 mr-2 text-sky-600"></i>
+          지속적인 학습
+        </h2>
+        <div class="highlight">
+          <div class="list-item">
+            SSR과 SSG: 모던 리액트 딥다이브 스터디를 통해 리액트와 Next.js 심화
+            학습
+          </div>
+          <div class="list-item">
+            마이크로 프론트엔드 아키텍처: 확장 가능하고 유지보수 용이한 시스템
+            구축을 목표로 연구 중
+          </div>
+          <div class="list-item">
+            Progressive Web Apps (PWA): 오프라인 기능과 네이티브 앱과 유사한
+            사용자 경험 제공 방법 학습중
+          </div>
+          <div class="list-item">
+            서버/클라이언트 컴포넌트 최적화: next-cookies의 server 컴포넌트와
+            client 컴포넌트 사용에 대한 고민 -
+            <a
+              href="https://velog.io/@hansw98/next-cookie%EC%82%AC%EC%9A%A9%EA%B8%B0"
+              >블로그 포스트</a
+            >
+          </div>
+          <div class="list-item">
+            리액트의 내부적인 동작 및 동작원리에 대한 학습후 블로그 포스팅 중
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
