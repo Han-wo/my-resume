@@ -314,10 +314,10 @@
           </ul>
 
           <h4>
-            AWS 인프라 비용 최적화와 네트워크 보안 설계
+            AWS 인프라 비용 최적화
             <span class="sub">(2026.11 - 진행중)</span>
           </h4>
-          <p class="stack">AWS EC2, EBS, ELB, VPC, CodeBuild, S3</p>
+          <p class="stack">AWS EC2, EBS, ELB, CodeBuild, S3</p>
           <ul>
             <li>
               켜진 서버의 CPU·메모리·디스크 사용률과 꺼진 서버의
@@ -326,15 +326,40 @@
             </li>
             <li>
               미사용 로드밸런서 제거(월 약 $71)와 t3 → t3a 인스턴스 전환(월 약
-              $149 절감 예상) 진행
-            </li>
-            <li>
-              모든 서브넷이 public이던 구조를 private 서브넷·인터페이스
-              엔드포인트·LLM 게이트웨이 구조로 바꾸는 네트워크 보안 설계
+              $149 절감 예상)
             </li>
             <li>
               AWS CodeBuild로 프론트엔드 빌드 산출물을 만들어 S3에 저장하는 빌드
               스펙 구성
+            </li>
+          </ul>
+
+          <h4>
+            AWS private 서브넷 구축과 네트워크 보안 강화
+            <span class="sub">(2026.12 - 진행중)</span>
+          </h4>
+          <p class="stack">
+            AWS VPC, Interface Endpoint, SSM, ECR, RDS, Security Group, Bash
+          </p>
+          <ul>
+            <li>
+              NAT·배스천·엔드포인트 방식의 비용과 노출 범위를 비교해, 인터넷
+              경로가 없는 private 서브넷과 인터페이스 엔드포인트(SSM·ECR) 구조로
+              설계·구축
+            </li>
+            <li>
+              개발 환경 서버 3대를 공인 IP 없는 private 서브넷으로 옮기고, RDS도
+              private DB 서브넷으로 이전하며 엔드포인트 이름을 유지해 앱 설정
+              변경 없이 전환
+            </li>
+            <li>
+              이전 후 막힌 LLM 호출을 LLM 게이트웨이 한 곳으로 모아 해결하고,
+              역할별 보안 그룹으로 필요한 연결만 허용, 서버 접속은 SSH 대신
+              SSM으로 전환
+            </li>
+            <li>
+              기본 AMI와 Bash 스크립트로 PoC 환경(서버 3대·보안
+              그룹·도메인·모니터링 등록) 생성을 자동화해 약 3분 만에 구성
             </li>
           </ul>
         </div>
